@@ -1,0 +1,5 @@
+# Runtime dependencies. Transitive packages are resolved by pip.
+faster-whisper==1.0.3
+keyboard==0.13.5
+PyAudio==0.2.14
+PySide6-Essentials==6.11.1
